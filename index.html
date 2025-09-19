@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drill 1</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>  
+<style>
+    body{
+        background-color: rgb(222, 255, 150);
+        }
+</style>
+</head>
+<body>
+    <div class="container">
+    <h1 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
+    >Simple Average Calculator</h2>
+
+    <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Score 1</p>
+    <input id="score1" type="text">
+
+    <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Score 2:</p>
+    <input id="score2" type="text">
+
+    <button py-click="compute_average" style="background-color: rgb(233, 252, 129);">COMPUTE</button>
+
+    <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Average: <span id="average"></span></p>
+    <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Passed? <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</div>
+    
+
+
+
+
+</body>
+</html>
